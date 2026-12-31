@@ -1,8 +1,11 @@
 # 👑 KING TRANSFER
 
-**Développé par KING's Studio**
+**Une application développée par KING'S STUDIO.**
 
-KING TRANSFER est une application Windows conçue pour faciliter le transfert de fichiers entre ordinateurs.
+🚀 Découvrez KING TRANSFER, une application conçue pour faciliter le transfert de fichiers entre ordinateurs.
+
+❤️ **[Soutenir le développement de KING TRANSFER](https://zlntupbd.mychariow.link/prd_5w5t23u3/checkout)**
+
 
 ## 🚀 Fonctionnalités
 
