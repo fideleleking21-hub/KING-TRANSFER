@@ -49,3 +49,7 @@ https://wa.me/243861318447
 ---
 
 © 2026 KING's Studio. Tous droits réservés.
+## 💖 Soutenir le projet
+Vous aimez l'application et souhaitez aider à financer sa diffusion ? 
+👉 **[Faire un don libre sur Chariow](https://votre-lien-chariow.com)**
+
